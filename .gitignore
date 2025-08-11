@@ -1,0 +1,5 @@
+# Ignore the file containing secret API keys
+.env
+
+# Ignore Python's cache folder
+__pycache__/

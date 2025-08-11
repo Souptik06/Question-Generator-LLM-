@@ -1,0 +1,59 @@
+@title Uniform Combinations
+@description This question tests the ability to solve counting problems by applying the fundamental counting principle to find the total number of possible combinations from different sets of choices.
+@question A deli offers a build-your-own sandwich special where a customer chooses one type of bread, one type of meat, and one type of cheese. The table below lists the available choices. How many different sandwich combinations are possible?
+
+## Sandwich Choices
+
+| Bread | Meat | Cheese |
+| :---: | :---: | :---: |
+| White | Turkey | Provolone |
+| Wheat | Ham | Swiss |
+| Rye | Roast Beef | Cheddar |
+| Sourdough | | American |
+
+@instruction Read the table to determine the number of options for each choice, then calculate the total number of possible combinations.
+@difficulty easy
+@Order 1
+@option 10
+@option 11
+@@option 48
+@option 36
+@explanation To find the total number of different sandwich combinations, we use the fundamental counting principle. We multiply the number of options available for each choice.
+1.  **Count the bread options:** There are 4 types of bread (White, Wheat, Rye, Sourdough).
+2.  **Count the meat options:** There are 3 types of meat (Turkey, Ham, Roast Beef).
+3.  **Count the cheese options:** There are 4 types of cheese (Provolone, Swiss, Cheddar, American).
+4.  **Multiply the number of options together:**
+    Number of combinations = (Number of Breads) × (Number of Meats) × (Number of Cheeses)
+    Number of combinations = 4 × 3 × 4 = 48.
+Therefore, there are 48 different possible sandwich combinations.
+@subject Quantitative Math
+@unit Data Analysis & Probability
+@topic Counting & Arrangement Problems
+@plusmarks 1
+
+@title Crate Dimensions and Volume
+@description This question assesses the ability to determine the dimensions and volume of a larger rectangular prism filled with smaller, uniform objects, based on a two-dimensional representation.
+@question A shipping crate is being fully packed with identical cubic boxes. There is no extra space between the boxes. The diagram provided is a top-down view showing the bottom layer of cubic boxes inside the crate. Each cubic box has an edge length of 1.5 feet. If the crate is packed with a total of 3 layers of boxes, what is the volume of the crate in cubic feet?
+
+[IMAGE: Top-down view of a rectangle containing a 2 by 5 grid of squares.]
+@instruction Calculate the length, width, and height of the crate based on the dimensions of the cubes and their arrangement, then compute the total volume.
+@difficulty moderate
+@Order 2
+@option 45
+@option 67.5
+@@option 101.25
+@option 225
+@explanation To find the volume of the crate, we first need to determine its interior dimensions: length, width, and height.
+1.  **Determine the dimensions of the base:** The top-down view shows a 2x5 arrangement of cubic boxes.
+    - The **width** of the crate is determined by the side with 2 boxes: Width = 2 × 1.5 feet = 3 feet.
+    - The **length** of the crate is determined by the side with 5 boxes: Length = 5 × 1.5 feet = 7.5 feet.
+2.  **Determine the height:** The crate is packed with 3 layers of boxes, and each box has a height (edge length) of 1.5 feet.
+    - The **height** of the crate is: Height = 3 × 1.5 feet = 4.5 feet.
+3.  **Calculate the volume:** The volume of a rectangular prism (the crate) is Length × Width × Height.
+    - Volume = 7.5 feet × 3 feet × 4.5 feet
+    - Volume = 22.5 feet² × 4.5 feet
+    - Volume = 101.25 cubic feet.
+@subject Quantitative Math
+@unit Geometry and Measurement
+@topic Area & Volume
+@plusmarks 1
