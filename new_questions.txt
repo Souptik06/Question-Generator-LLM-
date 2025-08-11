@@ -1,58 +1,51 @@
 @title Uniform Combinations
-@description This question tests the ability to solve counting problems by applying the fundamental counting principle to find the total number of possible combinations from different sets of choices.
-@question A deli offers a build-your-own sandwich special where a customer chooses one type of bread, one type of meat, and one type of cheese. The table below lists the available choices. How many different sandwich combinations are possible?
+@description This assessment tests the ability to solve counting problems using the fundamental counting principle.
+@question A deli offers a lunch special where a customer chooses 1 type of sandwich, 1 type of side, and 1 type of drink. The table shows the available options. How many different lunch special combinations are possible?
 
-## Sandwich Choices
+## Lunch Special Choices
 
-| Bread | Meat | Cheese |
+| Sandwich | Side | Drink |
 | :---: | :---: | :---: |
-| White | Turkey | Provolone |
-| Wheat | Ham | Swiss |
-| Rye | Roast Beef | Cheddar |
-| Sourdough | | American |
+| Turkey | Chips | Soda |
+| Ham | Salad | Water |
+| Veggie | | Juice |
 
-@instruction Read the table to determine the number of options for each choice, then calculate the total number of possible combinations.
+@instruction Select the correct number of possible combinations.
 @difficulty easy
 @Order 1
-@option 10
-@option 11
-@@option 48
-@option 36
-@explanation To find the total number of different sandwich combinations, we use the fundamental counting principle. We multiply the number of options available for each choice.
-1.  **Count the bread options:** There are 4 types of bread (White, Wheat, Rye, Sourdough).
-2.  **Count the meat options:** There are 3 types of meat (Turkey, Ham, Roast Beef).
-3.  **Count the cheese options:** There are 4 types of cheese (Provolone, Swiss, Cheddar, American).
-4.  **Multiply the number of options together:**
-    Number of combinations = (Number of Breads) × (Number of Meats) × (Number of Cheeses)
-    Number of combinations = 4 × 3 × 4 = 48.
-Therefore, there are 48 different possible sandwich combinations.
+@option 8
+@option 9
+@@option 18
+@option 27
+@explanation To find the total number of different combinations, we use the fundamental counting principle, which states that we multiply the number of options for each choice.
+There are 3 choices for the sandwich (Turkey, Ham, Veggie).
+There are 2 choices for the side (Chips, Salad).
+There are 3 choices for the drink (Soda, Water, Juice).
+Total combinations = (Number of sandwich choices) × (Number of side choices) × (Number of drink choices)
+Total combinations = 3 × 2 × 3 = 18.
+Therefore, there are 18 different lunch special combinations possible.
 @subject Quantitative Math
 @unit Data Analysis & Probability
 @topic Counting & Arrangement Problems
 @plusmarks 1
 
-@title Crate Dimensions and Volume
-@description This question assesses the ability to determine the dimensions and volume of a larger rectangular prism filled with smaller, uniform objects, based on a two-dimensional representation.
-@question A shipping crate is being fully packed with identical cubic boxes. There is no extra space between the boxes. The diagram provided is a top-down view showing the bottom layer of cubic boxes inside the crate. Each cubic box has an edge length of 1.5 feet. If the crate is packed with a total of 3 layers of boxes, what is the volume of the crate in cubic feet?
-
-[IMAGE: Top-down view of a rectangle containing a 2 by 5 grid of squares.]
-@instruction Calculate the length, width, and height of the crate based on the dimensions of the cubes and their arrangement, then compute the total volume.
+@title Box Dimensions for Cans
+@description This assessment tests the ability to determine the dimensions of a container based on the dimensions and arrangement of objects packed inside.
+@question The top view shows a box designed to tightly pack identical cylindrical cans in a single layer. The cans are arranged in a 3x2 grid as shown. Each can has a diameter of 4 cm and a height of 10 cm. What are the interior dimensions of the box in centimeters?
+[IMAGE: Top-down view of a 3 by 2 grid of circles inside a rectangle.]
+@instruction Based on the diagram and given information, calculate the length, width, and height of the box.
 @difficulty moderate
 @Order 2
-@option 45
-@option 67.5
-@@option 101.25
-@option 225
-@explanation To find the volume of the crate, we first need to determine its interior dimensions: length, width, and height.
-1.  **Determine the dimensions of the base:** The top-down view shows a 2x5 arrangement of cubic boxes.
-    - The **width** of the crate is determined by the side with 2 boxes: Width = 2 × 1.5 feet = 3 feet.
-    - The **length** of the crate is determined by the side with 5 boxes: Length = 5 × 1.5 feet = 7.5 feet.
-2.  **Determine the height:** The crate is packed with 3 layers of boxes, and each box has a height (edge length) of 1.5 feet.
-    - The **height** of the crate is: Height = 3 × 1.5 feet = 4.5 feet.
-3.  **Calculate the volume:** The volume of a rectangular prism (the crate) is Length × Width × Height.
-    - Volume = 7.5 feet × 3 feet × 4.5 feet
-    - Volume = 22.5 feet² × 4.5 feet
-    - Volume = 101.25 cubic feet.
+@option $3 \times 2 \times 10$
+@option $6 \times 4 \times 10$
+@@option $12 \times 8 \times 10$
+@option $12 \times 8 \times 4$
+@explanation To find the interior dimensions of the box, we need to calculate the total length, width, and height required to fit all the cans tightly.
+The diameter of each can is 4 cm.
+The length of the box must accommodate 3 cans placed side-by-side: Length = 3 × diameter = 3 × 4 cm = 12 cm.
+The width of the box must accommodate 2 cans placed side-by-side: Width = 2 × diameter = 2 × 4 cm = 8 cm.
+Since the cans are in a single layer, the height of the box must be equal to the height of one can, which is 10 cm.
+Therefore, the dimensions of the box are 12 cm × 8 cm × 10 cm.
 @subject Quantitative Math
 @unit Geometry and Measurement
 @topic Area & Volume

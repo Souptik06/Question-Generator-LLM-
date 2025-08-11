@@ -1,6 +1,7 @@
 import os
 import google.generativeai as genai
 from dotenv import load_dotenv
+import docx
 
 # Load API key from .env
 load_dotenv()
@@ -177,3 +178,11 @@ with open("new_questions.txt", "w", encoding="utf-8") as f:
     f.write(output_text)
 
 print("Questions generated and saved to new_questions.txt")
+
+# Create a new Document
+doc = docx.Document()
+    # Add the generated text as a paragraph
+doc.add_paragraph(output_text)
+    # Save the document
+doc.save("new_questions.docx")
+print("Successfully saved questions to new_questions.docx")
